@@ -1,0 +1,20 @@
+CityCare Urgent Care
+789 Wellness Blvd
+Philadelphia, PA
+
+Patient: Michael Brown
+Visit Date: 02/28/2026
+Invoice Date: 03/02/2026
+
+----------------------------------------
+Office Visit Fee        $150.00
+X-Ray Services          $200.00
+Medication              $75.00
+----------------------------------------
+
+Amount Billed: $425.00
+Insurance Covered: $250.00
+
+*** FINAL AMOUNT DUE: $175.00 ***
+
+Please remit payment within 15 days.

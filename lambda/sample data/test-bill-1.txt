@@ -1,0 +1,16 @@
+Reardon Dental Clinic
+123 Main Street
+Philadelphia, PA
+
+Patient Name: A Stuccio
+Date of Service: 02/09/2026
+Invoice Date: 02/15/2026
+
+Procedure: Dental Cleaning
+Procedure Code: D1110
+
+Total Charges: $245.00
+Insurance Paid: $160.00
+Patient Responsibility: $85.00
+
+Thank you for your visit!

@@ -1,0 +1,25 @@
+Green Valley Hospital
+456 Health Ave
+Philadelphia, PA
+
+Patient Name: Emily Carter
+Account Number: 556789123
+
+Date of Service: 03/01/2026
+Invoice Date: 03/05/2026
+
+-----------------------------------
+Room Charges            $350.00
+Medication              $120.00
+Lab Services            $180.00
+-----------------------------------
+
+TOTAL AMOUNT: $650.00
+
+Insurance Adjustment: $200.00
+Insurance Paid: $300.00
+Patient Balance Due: $150.00
+
+Due Date: 03/20/2026
+
+For billing questions call (800) 123-4567

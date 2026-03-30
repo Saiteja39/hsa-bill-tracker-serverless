@@ -1,0 +1,13 @@
+ABC Family Healthcare
+Billing Statement
+
+Patient: John Doe
+Service Date: 01/20/2026
+Invoice Date: 01/25/2026
+
+Consultation Fee: $120.00
+Lab Tests: $80.00
+
+TOTAL AMOUNT DUE: $200.00
+
+Please pay within 30 days.

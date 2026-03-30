@@ -1,0 +1,15 @@
+United Healthcare
+Explanation of Benefits
+
+Member: A Stuccio
+Claim Number: 987654321
+Service Date: 02/09/2026
+
+Provider: Reardon Dental Clinic
+
+Amount Billed: $245.00
+Plan Discount: $20.00
+Insurance Paid: $160.00
+Patient Responsibility: $65.00
+
+This is not a bill.
